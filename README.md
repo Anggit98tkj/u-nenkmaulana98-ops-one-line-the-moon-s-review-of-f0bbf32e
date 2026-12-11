@@ -6,7 +6,7 @@
 
 A make.fun entry for the "One Line: The Moon's Review of Earth" bounty.
 `main.py` writes one line, in the voice of the Moon reviewing Earth after
-four billion years, to `/output/entry.txt` (one line, 134 characters).
+four billion years, to `/output/entry.txt` (one line, 139 characters).
 
 ## Run
 

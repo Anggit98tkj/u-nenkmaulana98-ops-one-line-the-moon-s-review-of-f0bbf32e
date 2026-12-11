@@ -9,7 +9,7 @@ import os
 
 LINE = (
     "Four billion years pulling your tides, watching your lights blink on, "
-    "and all you did was stare back, plant a flag, and litter my sky."
+    "and all you did was stare back, plant a flag, and litter my sky. 1/5."
 )
 
 
